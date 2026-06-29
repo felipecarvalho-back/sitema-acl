@@ -1,0 +1,19 @@
+{
+    "name": "felipe-etec/simple-php-acl",
+    "description": "Um sistema simples e eficiente de controle de acesso (ACL) baseado em papéis (roles) e permissões usando PDO e PHP.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Felipe ETEC"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "FelipeEtec\\SimpleAcl\\": "src/"
+        }
+    }
+}
